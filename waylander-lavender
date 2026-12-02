@@ -1,0 +1,54 @@
+cat > ~/.config/waybar/style.css <<'EOF'
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans";
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: rgba(30, 30, 46, 0.94);
+    color: #cdd6f4;
+}
+
+#workspaces,
+#window,
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#tray {
+    background: #313244;
+    padding: 5px 12px;
+    margin: 5px 3px;
+    border-radius: 10px;
+}
+
+#workspaces button {
+    color: #a6adc8;
+    padding: 0 8px;
+}
+
+#workspaces button.active {
+    color: #1e1e2e;
+    background: #b4befe;
+    border-radius: 8px;
+}
+
+#clock {
+    color: #b4befe;
+    font-weight: bold;
+}
+
+#network {
+    color: #94e2d5;
+}
+
+#pulseaudio {
+    color: #cba6f7;
+}
+
+#battery {
+    color: #a6e3a1;
+}
+EOF
