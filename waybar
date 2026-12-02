@@ -1,0 +1,49 @@
+mkdir -p ~/.config/waybar
+
+cat > ~/.config/waybar/config.jsonc <<'EOF'
+{
+  "layer": "top",
+  "position": "top",
+  "height": 38,
+  "spacing": 8,
+
+  "modules-left": ["hyprland/workspaces", "hyprland/window"],
+  "modules-center": ["clock"],
+  "modules-right": ["network", "pulseaudio", "battery", "tray"],
+
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "all-outputs": true
+  },
+
+  "hyprland/window": {
+    "max-length": 40
+  },
+
+  "clock": {
+    "format": "  {:%I:%M %p   %d %B}",
+    "tooltip": true
+  },
+
+  "network": {
+    "format-wifi": "  {essid}",
+    "format-disconnected": "󰖪  Disconnected"
+  },
+
+  "pulseaudio": {
+    "format": "  {volume}%",
+    "format-muted": "󰝟  Muted",
+    "on-click": "pavucontrol"
+  },
+
+  "battery": {
+    "format": "  {capacity}%",
+    "format-charging": "  {capacity}%"
+  },
+
+  "tray": {
+    "spacing": 10
+  }
+}
+EOF
